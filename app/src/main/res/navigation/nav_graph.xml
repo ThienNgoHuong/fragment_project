@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/counterFragment">
+
+    <fragment
+        android:id="@+id/counterFragment"
+        android:name="com.example.fragment_project.counter.CounterFragment"
+        android:label="Counter" />
+
+    <fragment
+        android:id="@+id/displayFragment"
+        android:name="com.example.fragment_project.display.DisplayFragment"
+        android:label="Display" />
+
+    <fragment
+        android:id="@+id/resetFragment"
+        android:name="com.example.fragment_project.reset.ResetFragment"
+        android:label="Reset" />
+
+</navigation>
